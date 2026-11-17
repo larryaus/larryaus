@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Larry Zhang 👋
 
-<!--
-**larryaus/larryaus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer · React / TypeScript · Python · Cloud & Applied AI**
 
-Here are some ideas to get you started:
+📍 Melbourne, Australia · [Portfolio](https://larryaus.github.io/) · [LinkedIn](https://www.linkedin.com/in/larry-zhang/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineer with **10 years of experience** across financial services, e-commerce and software products. My foundation is frontend engineering with React and TypeScript, complemented by backend APIs, cloud-native systems and hands-on AI projects.
+
+### What I work with
+
+- **Frontend:** React, TypeScript, GraphQL / Apollo, Redux, Storybook, Jest, React Testing Library
+- **Backend:** Python, FastAPI, Node.js / Express, REST APIs, PostgreSQL
+- **Cloud & systems:** AWS, Docker, Kubernetes, CI/CD, distributed systems
+- **Applied AI:** RAG, AWS Bedrock, agents, AI developer tooling
+
+### Selected independent projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Enterprise Knowledge Assistant](https://github.com/larryaus/agentic-rag) | Citation-grounded RAG, FastAPI, AWS Bedrock, streaming responses and serverless deployment |
+| [PayFlow Engine](https://github.com/larryaus/payflow-engine) | Payment processing, microservices, Kafka, Redis and trace propagation |
+| [Model Router](https://github.com/larryaus/model-router) | AI coding model routing, quota awareness, verification and developer automation |
+| [Quota Glass](https://github.com/larryaus/Quota-Glass) | Local-first AI usage dashboard, historical trends, forecasting and alerts |
+
+### Let's connect
+
+Explore my work at **[larryaus.github.io](https://larryaus.github.io/)** or reach me at **[larry.zhang.job@gmail.com](mailto:larry.zhang.job@gmail.com)**.
