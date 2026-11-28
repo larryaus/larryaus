@@ -19,6 +19,7 @@ I'm a software engineer with **10 years of experience** across financial service
 | --- | --- |
 | [Enterprise Knowledge Assistant](https://github.com/larryaus/agentic-rag) | Citation-grounded RAG, FastAPI, AWS Bedrock, streaming responses and serverless deployment |
 | [PayFlow Engine](https://github.com/larryaus/payflow-engine) | Payment processing, microservices, Kafka, Redis and trace propagation |
+| [Incident Investigation Agent](https://github.com/larryaus/incident-agent) | Read-only AI incident investigation for the two projects above, Strands, Claude, OpenTelemetry and human-approved fixes |
 | [Model Router](https://github.com/larryaus/model-router) | AI coding model routing, quota awareness, verification and developer automation |
 | [Quota Glass](https://github.com/larryaus/Quota-Glass) | Local-first AI usage dashboard, historical trends, forecasting and alerts |
 
